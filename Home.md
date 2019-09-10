@@ -8,7 +8,6 @@ d = right
 
 *how to win*
 avoid the falling enemies ( the mechs ) coming from the top of the screen to clear the level,
-clear all 10 levels to win
 
 *how to lose*
 get hit once by the falling mechs you lose and go back to level 1
